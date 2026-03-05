@@ -1,0 +1,114 @@
+.filters-group-container {
+  margin-top: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .filters-group-container {
+    width: 30%;
+    max-width: 350px;
+    margin-top: 48px;
+    flex-shrink: 0;
+  }
+}
+
+/* Write your CSS here */
+
+.filters-group-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-ip {
+  background-color: #f1f5f9;
+  height: 40px;
+  color: #64748b;
+  border: 0px;
+  outline: none;
+  padding-left: 20px;
+  border-radius: 10px;
+  padding-right: 10px;
+}
+
+.sub-heading {
+  font-family: Roboto;
+  font-size: 27px;
+  color: black;
+}
+
+.category-ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+.rating-ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+.normal-btn {
+  background: transparent;
+  border: 0px;
+  color: #475569;
+  font-size: 20px;
+  font-family: Roboto;
+}
+
+.active-btn {
+  background: transparent;
+  border: 0px;
+  color: #0967d2;
+  font-size: 20px;
+}
+
+.img-btn {
+  border: 0px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.star-img {
+  height: 23px;
+}
+
+.normal-p {
+  font-family: Roboto;
+  font-size: 23px;
+  color: #475569;
+  padding-top: 0px;
+  margin: 0px;
+}
+
+.active-p {
+  color: #0967d2;
+}
+
+.clear-btn {
+  height: 40px;
+  width: 130px;
+  border: 1px solid #0967d2;
+  color: #0967d2;
+  font-size: 18px;
+  background: transparent;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.category-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  height: 30px;
+  border: 0px;
+}
+
+@media (width: 768px) {
+  .normal-p {
+    font-size: 18px;
+  }
+}
